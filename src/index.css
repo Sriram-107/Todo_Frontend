@@ -1,0 +1,36 @@
+*,
+*::before,
+*::after {
+   margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Default mobile */
+:root { 
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  --h1-font-size:1.5rem;
+   --image-size:1.5rem;
+    --span-font-size:0.7rem;
+  --white-color:#FFFF;
+  --secondary-color: #e0d5ff;
+  --primary-color: #5cb85c;
+  --btn-color:#3c1c97
+}
+
+/* Tablet */
+@media screen and (min-width:768px){
+  
+}
+
+/* Desktop */
+@media screen and (min-width:1024px) {
+  :root{
+    --h1-font-size:3rem;
+    --image-size:3rem;
+    --span-font-size:1.2rem;
+  }
+}
+
